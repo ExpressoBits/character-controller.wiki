@@ -1,4 +1,4 @@
-# Setup for use
+# Initial Setup
 
 1. Open Project Settings
 
