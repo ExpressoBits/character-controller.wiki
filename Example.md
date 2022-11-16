@@ -12,5 +12,7 @@
 
 ![Setup_03](https://raw.githubusercontent.com/wiki/ExpressoBits/character-controller/Images/setup_example_03.png)
 
+3. Open the addons/character-controller/example/main/level.tsn scene and press play!
+
 ***
 
